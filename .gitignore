@@ -1,0 +1,18 @@
+# >>> AI agent files policy (same in every repo) >>>
+# Local only: session state, scratch, personal settings
+.ai/
+.superpowers/
+.playwright-mcp/
+CLAUDE.local.md
+.mcp.json
+# Public repo: agent docs and plans stay local too
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.antigravityignore
+.claude/
+.agents/
+docs/superpowers/
+docs/handoff/
+docs/archive/
+# <<< AI agent files policy <<<
